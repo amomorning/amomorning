@@ -28,15 +28,15 @@ My name is Yichen Mo, a Postdoctoral Researcher at Southeast University, working
 <!--START_SECTION:waka-->
 
 ```txt
-From: 18 November 2026 - To: 25 November 2026
+From: 21 November 2026 - To: 28 November 2026
 
-Total Time: 19 hrs 50 mins
+Total Time: 23 hrs 6 mins
 
-Markdown       6 hrs                 ███████▓░░░░░░░░░░░░░░░░░   30.31 %
-Typst          5 hrs 48 mins         ███████▒░░░░░░░░░░░░░░░░░   29.29 %
-TypeScript     3 hrs 8 mins          ████░░░░░░░░░░░░░░░░░░░░░   15.85 %
-Python         2 hrs 35 mins         ███▒░░░░░░░░░░░░░░░░░░░░░   13.07 %
-JSON           48 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.08 %
+Typst          6 hrs 51 mins         ███████▒░░░░░░░░░░░░░░░░░   29.70 %
+Markdown       5 hrs 3 mins          █████▒░░░░░░░░░░░░░░░░░░░   21.89 %
+TypeScript     4 hrs 45 mins         █████░░░░░░░░░░░░░░░░░░░░   20.59 %
+Python         2 hrs 52 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.46 %
+JSON           1 hr 1 min            █░░░░░░░░░░░░░░░░░░░░░░░░   04.41 %
 ```
 
 <!--END_SECTION:waka-->　　
